@@ -9,6 +9,7 @@ Sou uma profissional em constante evolução, com espírito colaborativo, pensam
 <br> 
 Mais informações
 LinkedIn: [Cíntia Dias](https://www.linkedin.com/in/diaslcintia/)
+<br>
 Portfólio: [Cíntia Dias](https://cintiadiasl.github.io/)
     
 ---
