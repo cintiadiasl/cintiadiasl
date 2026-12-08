@@ -7,7 +7,8 @@ Sou apaixonada por tecnologia, aprendizagem contínua e melhoria da qualidade do
 Acredito que testar vai muito além de executar cenários e identificar defeitos, mas consiste em compreender requisitos, analisar riscos, questionar comportamentos, considerar diferentes perspectivas e ter empatia pelas necessidades dos utilizadores.
 Sou uma profissional em constante evolução, com espírito colaborativo, pensamento analítico e vontade de contribuir para equipas que valorizam qualidade e melhoria contínua.
 <br> 
-Mais informações
+Mais informações:
+<br>
 LinkedIn: [Cíntia Dias](https://www.linkedin.com/in/diaslcintia/)
 <br>
 Portfólio: [Cíntia Dias](https://cintiadiasl.github.io/)
